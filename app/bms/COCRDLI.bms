@@ -336,7 +336,7 @@ ERRMSG  DFHMDF ATTRB=(ASKIP,BRT,FSET),                                 -
                COLOR=TURQUOISE,                                        -
                LENGTH=78,                                              -
                POS=(24,1),                                             -
-               INITIAL='  F3=Exit F7=Backward  F8=Forward'
+               INITIAL='F3=Exit S=View U=Update D=Delete F7=Bwd F8=Fwd'
         DFHMSD TYPE=FINAL
         END
 *
